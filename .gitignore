@@ -1,0 +1,6 @@
+__pycache__/
+*.exe
+*.o
+files.txt
+fingerprints.tsv
+groups.tsv
